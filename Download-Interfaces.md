@@ -26,11 +26,21 @@ The possible filter options are:
 
 When the query is started a new window will pop up, pending for a result. All
 found entries will be listed in this section. The displayed parameters can be configured
-by right clicking the title bar. For the example above the physical observables
-are relevant (HMI), but not shown by default, so they can be added to the result list
-by clicking the entry in the context menu.
+by right clicking the title bar.
 The desired data can be downloaded through the button at the bottom right, or by
 double clicking the entry. Already downloaded data will be opened at this actions.
-There are three different icons signaling the current state:
 
-# Heliophysics Events Knowledgebase
+![Query Results](./images/download_result.PNG)
+
+# Heliophysics Events Knowledgebase (File → Download from HEK)
+The heliophysics events knowledgebase is quite similar to the VSO interface.
+For the query a time range and the event type have to be specified.
+By clicking the search button the known detections are displayed in the box below.
+The events of interest can be selected from the list, by pressing the button at the
+bottom or double clicking an item a VSO query will be started. The query corresponds
+to the parameters of the selected event. Note that it might be possible that
+no data can be found for some events. The new results open analogous to the VSO
+results.
+
+
+![HEK Interface](./images/hek.PNG)
