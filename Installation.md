@@ -38,8 +38,6 @@ Afterwards the executable can be found in the scripts or bin folder of your Pyth
 
 **For additional installation information see:**
 
-Anaconda: [https://conda.io/docs/user-guide/install/index.html]
-
-SunPy: [http://docs.sunpy.org/en/stable/guide/installation/index.html]
-
-PyQt: [http://pyqt.sourceforge.net/Docs/PyQt5/installation.html]
+* Anaconda: [https://conda.io/docs/user-guide/install/index.html](https://conda.io/docs/user-guide/install/index.html)
+* SunPy: [http://docs.sunpy.org/en/stable/guide/installation/index.html]([http://docs.sunpy.org/en/stable/guide/installation/index.html])
+* PyQt: [http://pyqt.sourceforge.net/Docs/PyQt5/installation.html](http://pyqt.sourceforge.net/Docs/PyQt5/installation.html)
