@@ -66,7 +66,7 @@ can therefore be set in this dialog. The same option is available in the contras
 ![Colormap](./images/cmap.PNG)
 *Example with a red blue gradient*
 
-# FFT- Filter
+# FFT-Filter
 **(Tool → FFT)**
 
 The Fast-Fourier-Transform (FFT) tool allows the user to enhance features of selected
@@ -91,7 +91,7 @@ such as a Butterworth filter.
 ![FFT Application](./images/fft_app.PNG)
 *FFT-Tool with the filtered example image*
 
-# Wavelet - Filter
+# Wavelet-Filter
 **(Tools → Wavelet Filter)**
 
 Similar to the Fourier transformation, the wavelet transform uses a superposition
