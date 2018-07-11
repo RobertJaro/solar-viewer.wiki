@@ -16,7 +16,8 @@ the corresponding coordinates (or the pixel position if no coordinates are speci
 
 ![Overview](./images/overview.PNG)
 
-# Plot Settings (View -> Plot Settings)
+# Plot Settings
+**(View -> Plot Settings)**
 
 To customize the visualization, additional components can be selected. This also affects
 the exported images. It is possible to add a **colorbar**, **grid** and **limb** line.
@@ -25,7 +26,8 @@ image the levels must be specified in percent.
 
 ![Customized Plot](./images/visualization.PNG)
 
-# Profile (Tools → Profile)
+# Profile
+**(Tools → Profile)**
 
 For the profile plot pixels are extracted along a defined line. There are three options
 to select the line:
@@ -53,7 +55,8 @@ Horizontal                 | Vertical                  | Free Line
 ![](./images/profile_h.PNG)  |  ![](./images/profile_v.PNG) | ![](./images/profile_f.PNG)
 
 
-# Data Highlighting (Tools → Highlight Values)
+# Data Highlighting
+**(Tools → Highlight Values)**
 
 This tool can be used to plot dots at regions of interest. After selecting the tool from the menu,
 an indicator for the mouse position will be activated in the current viewer.
@@ -70,7 +73,8 @@ load a previously stored file.
 When working with different colormaps it is necessary to pick appropriate colors to increase visibility.
 This can be achieved with the section at the bottom, here it is possible to change the text and dot color.
 
-# Overlaying (View → Composite Map → Settings)
+# Overlaying
+**(View → Composite Map → Settings)**
 
 For composite maps the data is superimposed in a single image (File → Open SunPy Composite Map).
 To adjust the order and the transparency of the single maps this tool can be used.
