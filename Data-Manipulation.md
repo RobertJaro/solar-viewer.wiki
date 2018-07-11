@@ -1,6 +1,7 @@
 The application features various data manipulation tools, including the adjustment of the normalization, colormaps and contrast as well as filters. An advantage when using this application is to switch between different representations and apply various filters without much effort.
 
-# Contrast Tool (Tools → Contrast)
+# Contrast Tool
+**(Tools → Contrast)**
 
 When displaying data it is often not necessary to take all data into account. Environmental
 influences can result in high peaked or negative values which can be
@@ -12,7 +13,8 @@ be assigned to a specific color.
 
 ![Contrast](./images/contrast.PNG)
 
-# Adjust Data Tool (Tools → Adjust Data)
+# Adjust Data Tool
+**(Tools → Adjust Data)**
 
 To cut the values from the data the Value-Adjustment-Tool can be used . The main intention of this tool
 is to apply the contrast settings permanently to the data (e.g.: export as FITS).
@@ -25,7 +27,8 @@ Summarized the possible actions are:
 2. Shift the data values
 3. Clip data to a specific range
 
-# Normalization (Edit → Change Normalization)
+# Normalization
+**(Edit → Change Normalization)**
 
 The representation of the image is in general not a true color image, but a false color
 visualization depending on the data values. A mapping is required to assign each
@@ -48,7 +51,8 @@ Linear                     | Logarithmic               | ASINH
 ![](./images/norm_linear.PNG)  |  ![](./images/norm_log.PNG) | ![](./images/norm_asinh.PNG)
 
 
-# Colormap (Edit → Change Colormap)
+# Colormap
+**(Edit → Change Colormap)**
 
 The function of the colormap in the value to color mapping process is to assign
 the defined colors. There is a large amount of predefined colormaps available.
@@ -62,7 +66,8 @@ can therefore be set in this dialog. The same option is available in the contras
 ![Colormap](./images/cmap.PNG)
 *Example with a red blue gradient*
 
-# FFT- Filter (Tool → FFT)
+# FFT- Filter
+**(Tool → FFT)**
 
 The Fast-Fourier-Transform (FFT) tool allows the user to enhance features of selected
 spatial scales from the image. The FFT is an algorithm that transforms from spatial
@@ -86,7 +91,8 @@ such as a Butterworth filter.
 ![FFT Application](./images/fft_app.PNG)
 *FFT-Tool with the filtered example image*
 
-# Wavelet - Filter (Tools → Wavelet Filter)
+# Wavelet - Filter
+**(Tools → Wavelet Filter)**
 
 Similar to the Fourier transformation, the wavelet transform uses a superposition
 of functions to represent other functions. In case of the Fourier transformation the
@@ -115,7 +121,8 @@ Before                     | After
 ![](./images/wavelet_before.PNG)  |  ![](./images/wavelet_after.PNG)
 *Comparison of an example image, before and after applying the wavelet filter (wavelet:db8, level:3, sigma:4).*
 
-# Derotation (Edit → Composite Map → Derotate/Coalign)
+# Derotation
+**(Edit → Composite Map → Derotate/Coalign)**
 
 When working with composite maps it could be necessary to compensate the solar
 rotation. For larger time differences the rotation should be taken into account.
