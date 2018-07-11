@@ -1,0 +1,5 @@
+* [User Guide](./User-Guide)
+  * [Installation](./Installation)
+  * [Download Interfaces](./Download-Interfaces)
+    * [Virtual Solar Observatory](./Download-Interfaces#virtual-solar-observatory)
+    * [Heliophysics Events Knowledgebase](./Download-Interfaces#Heliophysics-Events-Knowledgebase)
