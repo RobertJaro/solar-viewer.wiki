@@ -119,6 +119,7 @@ function can be selected and the thresholding can be applied afterwards.
 Before                     | After
 :-------------------------:|:-------------------------:|
 ![](./images/wavelet_before.PNG)  |  ![](./images/wavelet_after.PNG)
+
 *Comparison of an example image, before and after applying the wavelet filter (wavelet:db8, level:3, sigma:4).*
 
 # Derotation
