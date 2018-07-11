@@ -5,7 +5,9 @@ In the application you will also notice the menu item "Data Manager". This is a 
 to access the acquired data. It enables the user to easier access and manage the data
 than keeping track of it in the file system.
 
-# Virtual Solar Observatory (File → Download Data)
+# Virtual Solar Observatory
+**(File → Download Data)**
+
 The first step is to query for entries. Various filters can be applied, but at least the time
 and one other filter parameter have to be specified. Filters can be added through the
 drop-box at the top. Each new filter is "and" concatenated with the others. Within the
@@ -32,7 +34,9 @@ double clicking the entry. Already downloaded data will be opened at this action
 
 ![Query Results](./images/download_result.PNG)
 
-# Heliophysics Events Knowledgebase (File → Download from HEK)
+# Heliophysics Events Knowledgebase
+**(File → Download from HEK)**
+
 The heliophysics events knowledgebase is quite similar to the VSO interface.
 For the query a time range and the event type have to be specified.
 By clicking the search button the known detections are displayed in the box below.
