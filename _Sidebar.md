@@ -2,4 +2,4 @@
   * [Installation](./Installation)
   * [Download Interfaces](./Download-Interfaces)
     * [Virtual Solar Observatory](./Download-Interfaces#virtual-solar-observatory)
-    * [Heliophysics Events Knowledgebase](./Download-Interfaces#Heliophysics-Events-Knowledgebase)
+    * [Heliophysics Events Knowledgebase](./Download-Interfaces#heliophysics-events-knowledgebase)
