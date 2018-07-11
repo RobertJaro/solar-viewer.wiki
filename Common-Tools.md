@@ -17,7 +17,7 @@ the corresponding coordinates (or the pixel position if no coordinates are speci
 ![Overview](./images/overview.PNG)
 
 # Plot Settings
-**(View -> Plot Settings)**
+**(View → Plot Settings)**
 
 To customize the visualization, additional components can be selected. This also affects
 the exported images. It is possible to add a **colorbar**, **grid** and **limb** line.
