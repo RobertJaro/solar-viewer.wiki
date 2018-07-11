@@ -1,6 +1,6 @@
 The application features various data manipulation tools, including the adjustment of the normalization, colormaps and contrast as well as filters. An advantage when using this application is to switch between different representations and apply various filters without much effort.
 
-# Contrast Tool
+# Contrast
 **(Tools → Contrast)**
 
 When displaying data it is often not necessary to take all data into account. Environmental
@@ -13,7 +13,7 @@ be assigned to a specific color.
 
 ![Contrast](./images/contrast.PNG)
 
-# Adjust Data Tool
+# Adjust Data
 **(Tools → Adjust Data)**
 
 To cut the values from the data the Value-Adjustment-Tool can be used . The main intention of this tool
