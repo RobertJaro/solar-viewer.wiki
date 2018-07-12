@@ -194,4 +194,34 @@ method in which the tool bar widget is already created. The tool bar will be
 presented as bar with single action items, whereas the viewer tool is a 
 dockable window which can be designed as desired.
 
+# Creating Plugins
 
+New plugins can be added in form of tools, dialogs, actions, tool bars and viewers.
+The easiest way to introduce new functionalities is by adding them to the application.
+Therefore the project contains the corresponding five Python sub-packages.
+When adding a new Python module (.py file) to one of this packages it will be automatically
+recognized during startup. Note that including the new module to the
+package also means adding an entry to the __init__.py file (add to __all__ list).
+When creating custom plugins they might be to specific for the solar viewer project.
+In this case it is possible to create separate Python packages and register them as
+a plugin. This can be accomplished by installing the Python package and defining
+the plugin as entry point, the unique identifier for solar viewer plugins is "**solarviewer.plugins**".
+The configuration for the entry points is in the setup file.
+
+For an example assume we want to register a module "demo_plugin" which is in the
+package alongside with the setup file. By using the lines below the plugin will be
+available in the solar viewer.
+
+```python
+from setuptools import setup
+
+setup(
+    name='demo_plugin',
+    version='1.0',
+    py_modules=["demo_plugin"],
+    entry_points={"solarviewer.plugins": 'dp=demo_plugin'}
+)
+```
+
+The static string can be avoided by using the defined field in the solar viewer (us
+import "from solarviewer import ENTRY_POINT_PLUGIN_NAME").
