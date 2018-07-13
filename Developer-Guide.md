@@ -5,7 +5,7 @@ In the first part the guideline for existing and new components is discussed, in
 second part the different components accessible for developers and the implementation
 of new features are presented.
 
-### Section Overview
+# Section Overview
 
 * [Application Architecture](./Application-Architecture)
 * [Plugins](./Plugins)
