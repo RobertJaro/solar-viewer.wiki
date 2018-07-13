@@ -33,8 +33,8 @@ Crop To Current View  | Crop the data to the currently zoomed part. | | Matplotl
 [Color Map](./Data-Manipulation#colormap) | Change the color map of the image. | **Colormap**(selection): the color definition for the value range<br><br>**Color Clipped Values**(color-selection): colorize clipped values above and below the limit | Matplotlib | SunPy Map
 [FFT-Filter](./Data-Manipulation#fft-filter) | Apply FFT highpass, lowpass or bandpass filter. Enhance features of selected spatial scales | **Highpass**(input): percent of the maximum frequency, frequencies below are filtered<br><br>**Lowpass**(input): percent of the maximum frequency, frequencies above are filtered<br><br>**Filter**(selection): the used filter (ideal, Butterworth) | ANY | SunPy Map
 [Wavelet-Filter](./Data-Manipulation#wavelet-filter) | Wavelet decomposition with truncation of small wavelet coefficients. | **Wavelet**(selection): wavelet (family + specific wavelet) and level for the decomposition<br><br>**Sigma**(spinner): noise value for threshold calculation (= sigma * sqrt(2 * log(data_size))) | ANY | SunPy Map
-[Derotation](./Data-Manipulation#derotation) | Adjustment of maps in a composite map according to the times. | | ANY | SunPy Map
-[Coalign](./Data-Manipulation#derotation) | Adjustment of maps in a composite map by matching features. | | ANY | SunPy Map
+[Derotation](./Data-Manipulation#derotation) | Adjustment of maps in a composite map according to the times. | | ANY | SunPy Composite Map
+[Coalign](./Data-Manipulation#derotation) | Adjustment of maps in a composite map by matching features. | | ANY | SunPy Composite Map
 SNR | Estimate the signal to noise ratio | | Matplotlib | SunPy Map 
 
 Data independent tools:
