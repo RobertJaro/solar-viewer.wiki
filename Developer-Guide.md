@@ -1,4 +1,4 @@
-This chapter focuses on the overall project structure without going into to much
+This section focuses on the overall project structure without going into to much
 details about the concrete implementation.
 
 In the first part the guideline for existing and new components is discussed, in the
