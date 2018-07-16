@@ -13,7 +13,7 @@ on how these tools are added to the application (e.g., menu item title, window t
 shortcut), therefore each controller has to provide a configuration parameter which
 contains this information. Most of the functionalities are operated through the base
 class (e.g., open/close, handle data changes). In this way new functions can be developed
-independent of each other. The table contains a brief summary of the
+independent of each other. The table below contains a brief summary of the
 configuration parameters and the required functions to implement.
 In the upcoming subsections these classes are going to be discussed in more detail.
 
