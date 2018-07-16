@@ -46,6 +46,7 @@ parameter empty, it will be assumed that the component does
 not depend on any content and is therefore always enabled (e.g., Download Tool).
 
 ![Item Configuration](./images/item_config.PNG)
+
 *Field and method overview of the menu item configuration.*
 
 # Action Controller
