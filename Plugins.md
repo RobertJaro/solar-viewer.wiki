@@ -1,6 +1,5 @@
 The controller is the primary class. By creating subclasses of
-this type new functionalities can be added. The direct subclass implementations
-can be are:
+this type new functionalities can be added. The direct subclass implementations are:
 
 ![Controller](./images/controller.PNG)
 *Class diagram of the direct controller implementations.*
