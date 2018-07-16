@@ -1,10 +1,5 @@
 The controller is the primary class. By creating subclasses of
-this type new functionalities can be added. The direct subclass implementations are:
-
-![Controller](./images/controller.PNG)
-*Class diagram of the direct controller implementations.*
-
-These are all specific implementations, for more common
+this type new functionalities can be added to the application. For the common
 use cases the application offers a dynamic set of components which can be used to
 implement new features in the existing environment. The specializations are
 summarized in their class structure:
