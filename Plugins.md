@@ -48,6 +48,30 @@ not depend on any content and is therefore always enabled (e.g., Download Tool).
 ![Item Configuration](./images/item_config.PNG)
 *Field and method overview of the menu item configuration.*
 
+# PyQt
+
+To work efficiently with the provided environment, the Qt-Designer should be used.
+With this program the interface can be designed easily. In the Solar Viewer Application
+these files can be compiled into py files using ``solarviewer/resource/ui_builder.py``.
+Simply place the ui file in the resource folder and execute the ui_builder. The 
+corresponding py files can be found in ``solarviewer/ui``.
+
+The result can be used to setup the associated Qt widget (view).
+```python
+...
+view = QWidget()
+ui = Ui_Demo() # setup class from Qt-Desginer
+ui.setupUi(view)
+...
+```
+Afterwards ui can be used to access the components of the view directly.
+
+
+When the controller implementations are used with the UI setup the 
+plugin corresponds to the view and control separation as specified by the 
+MVC pattern.
+For more complex features it is convenient to introduce a model. 
+
 # Action Controller
 
 The characteristic of the action controller is that it executes a single action after
@@ -55,7 +79,7 @@ the corresponding menu item was clicked (method onAction). The base class
 ActionController is not associated with data. An example is the data base settings
 functionality, here a dialog is opened and the settings can be changed. Note that a
 dialog controller would not work for this task because it is content related.
-The subclass DataActionController enables access to the currently viewed data.
+The subclass **DataActionController** enables access to the currently viewed data.
 When using it, the modifyData method has to be implemented. The active data
 model is handed over and can be manipulated, the returned object is the modified
 data model, the update triggers automatically (redraw viewer, update history,
@@ -71,12 +95,31 @@ class DemoActionController(ActionController):
         return ItemConfig().setMenuPath("File/Demo")
 
     def onAction(self):
-        pass  # execute action
+        # execute action
+        pass
+```
+
+```python
+from solarviewer.config.impl import DataActionController
+from solarviewer.config.base import *
+
+class DemoDataActionController(DataActionController):
+    @property
+    def item_config(self) -> ItemConfig:
+        # configuration by method chaining
+        return ItemConfig() \
+            .setMenuPath("File/Demo") \
+            .addSupportedViewer(ViewerType.ANY) \
+            .addSupportedData(DataType.MAP)
+        
+    def modifyData(self, data_model: DataModel) -> DataModel:
+        # perform content related action
+        return data_model
 ```
 
 # Dialog Controller
 
-The dialog controller adds a user interface to the action. The setupContent method 
+The dialog controller adds an user interface to the action. The setupContent method 
 allows to design the content of the dialog, an empty widget can be modified and filled 
 during this process. The currently viewed data can be loaded in the onDataChanged 
 method. On affirmation the onDataChanged method is executed, which is executed similar 
