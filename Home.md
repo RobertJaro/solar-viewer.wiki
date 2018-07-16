@@ -1,5 +1,7 @@
 Welcome to the Solar Viewer wiki!
 
+![Application Overview](./images/home.PNG)
+
 The Solar Viewer application is a data viewer and tool suite aimed for solar physics. It covers
 various functionalities, such as viewing, manipulating and analyzing data as well as
 acquiring data through the application.
