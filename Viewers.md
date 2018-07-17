@@ -33,7 +33,7 @@ and represent it as SunPy time series. In the SunPy documentation you will also
 find a list of currently supported instruments such as EVE, LYRA, GOES, RHESSI
 and NOAA.
 
-In addition to the SunPy data types, it is generally possible to open any 2D FITS file
+In addition to the SunPy data types, it is generally possible to open any **2D FITS** file
 with the viewer application. In this case the data is read with the AstroPy package
 and visualized either by Matplotlib (common method for AstroPy) or with Ginga.
 
