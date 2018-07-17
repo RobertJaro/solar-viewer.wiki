@@ -75,9 +75,11 @@ to frequency domain. When the image is transformed back, the original image is
 obtained. By applying a filter to the transformed image, it also gets modified in
 the spatial domain. When truncating the power spectrum certain features can be
 enhanced. There are three options provided in the FFT tool.
+
 * high-pass: truncates the low-frequency side, filters large spatial structures
 * low-pass: truncates the high-frequency side, filters small spatial structures
 * bandpass: filters on both sides, selects a certain range
+
 In terms of truncation a filter has to be used. The easiest approach would be an ideal
 filter which represents a sharp cutoff. A better approach is a soft filtering method,
 such as a Butterworth filter.
