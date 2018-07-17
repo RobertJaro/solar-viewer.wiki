@@ -186,15 +186,18 @@ class DemoDataToolController(DataToolController):
         return ItemConfig()  # custom configuration
 
     def setupContent(self, content_widget: QWidget):
-        # basic ui setup, without any data relation
+        # basic ui setup, without any data relation (use ui setup file)
         pass
 
     def onDataChanged(self, viewer_ctrl: ViewerController):
         # load data into view
+        # triggered on selection change of the viewer
+        # unsupported viewer controllers do not have to be considered
         pass
 
     def modifyData(self, data_model: DataModel) -> DataModel:
-        # manipulate the data here
+        # manipulate the data model
+        # triggered on apply
         return data_model
 ```
 
@@ -226,18 +229,34 @@ class DemoViewerToolController(ViewerToolController):
 
 # Toolbar Controller
 
-The toolbar controller is identical to the viewer tool controller, 
-only the setupContent(content_widget) method is replaced by the setup(tool_bar) 
-method in which the tool bar widget is already created. The tool bar will be 
-presented as bar with single action items, whereas the viewer tool is a 
-dockable window which can be designed as desired.
+The tool bar will be presented as bar with single action items. The ToolbarController manages the 
+state of the toolbar (enabled/disabled). The triggered actions in the toolbar have to be handled.
+For actions related to the view (such as the ViewerToolController) the ConnectionController can be used.
+Data related actions can use the ContentController to access the current data.
+
+```python
+class DemoToolbarController(ToolbarController):
+    @property
+    def item_config(self) -> ItemConfig:
+        return ItemConfig()  # custom configuration
+
+    def setup(self, toolbar_widget: QtWidgets.QToolBar):
+        # add actions to the toolbar
+        # toolbar_widget.addAction("TEXT")
+        pass
+
+    def onClose(self):
+        # cleanup (e.g. remove all open connections)
+        pass
+```
+
 
 # Creating Plugins
 
 New plugins can be added in form of tools, dialogs, actions, tool bars and viewers.
 The easiest way to introduce new functionalities is by adding them to the application.
 Therefore the project contains the corresponding five Python sub-packages.
-When adding a new Python module (.py file) to one of this packages it will be automatically
+When adding a new Python module (.py file) to one of this packages, it will be automatically
 recognized during startup. Note that including the new module to the
 package also means adding an entry to the __init__.py file (add to __all__ list).
 When creating custom plugins they might be to specific for the solar viewer project.
@@ -248,7 +267,7 @@ The configuration for the entry points is in the setup file.
 
 For an example assume we want to register a module "demo_plugin" which is in the
 package alongside with the setup file. By using the lines below the plugin will be
-available in the solar viewer.
+available in the solar viewer (after installing "demo_plugin").
 
 ```python
 from setuptools import setup
@@ -261,5 +280,5 @@ setup(
 )
 ```
 
-The static string can be avoided by using the defined field in the solar viewer (us
+The static string can be avoided by using the defined field in the solar viewer (use
 import "from solarviewer import ENTRY_POINT_PLUGIN_NAME").
