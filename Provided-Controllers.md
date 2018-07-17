@@ -63,8 +63,8 @@ the missing packages, on affirmation the installation task starts.
 Frequently used custom ui components can be found in ``solarviewer/ui/util.py``.
 
 ###### NotificationBox(QFrame)
- Message box for tool windows and dialogs. Use ``showMessage(message: str)`` to set the text.
- To hide the Notification box use ``hide()``.
+Message box for tool windows and dialogs. Use ``showMessage(message: str)`` to set the text.
+To hide the Notification box use ``hide()``.
  
 ###### QColorButton(QPushButton)
 Color chooser button. Use ```setColor(color: QColor)``` to change the color selection and ``color() -> QColor``
