@@ -18,7 +18,7 @@ be assigned to a specific color.
 
 To cut the values from the data the Value-Adjustment-Tool can be used . The main intention of this tool
 is to apply the contrast settings permanently to the data (e.g.: export as FITS).
-Another application is to deal with negative values
+Another use case is to deal with negative values
 (especially necessary when working with logarithmic norm). Those can be removed
 either by cutting them off, or by shifting the scale.
 
