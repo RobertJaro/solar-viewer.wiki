@@ -10,7 +10,7 @@ is provided for certain viewers and/or data types. The tools are only active if 
 supported type is active. The active viewer is marked active by ``>>`` in the title bar.
 
 The subsections contain detail information on the individual tools and viewers. 
-An Overview is provided below.
+An overview is provided below.
 
 ![Application Overview](./images/app.PNG)
 
