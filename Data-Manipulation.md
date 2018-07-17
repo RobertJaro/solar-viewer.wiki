@@ -99,7 +99,7 @@ such as a Butterworth filter.
 Similar to the Fourier transformation, the wavelet transform uses a superposition
 of functions to represent other functions. In case of the Fourier transformation the
 function is superposed in sines and cosines, for the wavelet transformation different
-functions are used. Additional an important role in wavelet transformation is the
+functions are used. Additional an important part in wavelet transformation is the
 scale of resolution. The idea is to see both small and gross features at once. This
 is done by representing the original signal with a linear combination of the chosen
 wavelet function. The resulting coefficients are used for the further analysis.
