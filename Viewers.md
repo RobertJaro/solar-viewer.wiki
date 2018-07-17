@@ -43,6 +43,6 @@ Basically there are two visualization methods available in the application.
 **Ginga** is a FITS-viewer developed at the Subaru Telescope. It provides a
 full viewer application, despite this it is also possible to use the viewer in custom
 applications as it is done for the solar viewer.
-The other viewer type is Matplotlib, it is a 2D visualization tool which produces
+The other viewer type is **Matplotlib**, it is a 2D visualization tool which produces
 publication quality figures. It is the primary visualization method used
 in SciPy and SunPy and is therefore strongly bound to the solar viewer application.
