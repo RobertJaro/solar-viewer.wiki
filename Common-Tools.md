@@ -77,7 +77,7 @@ This can be achieved with the section at the bottom, here it is possible to chan
 **(View → Composite Map → Settings)**
 
 For composite maps the data is superimposed in a single image (File → Open SunPy Composite Map).
-To adjust the order and the transparency of the single maps this tool can be used.
+This tool can be used to adjust the order and the transparency of the single maps.
 The alpha values will be set to 50% for each map by default, the stacking order is defined
 by the chronological order.
 When activating the settings-tool a list of the involved maps is shown.
