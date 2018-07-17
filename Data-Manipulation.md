@@ -30,7 +30,7 @@ Summarized the possible actions are:
 # Normalization
 **(Edit → Change Normalization)**
 
-The representation of the image is in general not a true color image, but a false color
+In general the representation of the image is not a true color image, but a false color
 visualization depending on the data values. A mapping is required to assign each
 value to a color, this is handled by two components, the normalization and the colormap.
 
