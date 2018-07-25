@@ -8,10 +8,11 @@ position.
 Data Type | Viewer Type | Description
 --- | --- | ---
 SunPy Map | Matplolib | Visualization of 2D solar maps, using coordinates and predefined plot settings according to the instrument specified by SunPy
-SunPy Map, 2D FITS | Ginga | 2D scientific data viewer, primarily focused on astrophysical data
-SunPy Composite Map | Matplotlib | Overlaying Map with adjustable visibility of each layer
-SunPy Series | Matplotlib | Visualization of timeseries from various instruments
-2D FITS | Matplotlib | Representation through the AstroPy package, including the coordinate system (WCS)
+SunPy Map, 2D FITS | Ginga | 2D scientific data viewer, primarily focused on astrophysical data.
+SunPy Composite Map | Matplotlib | Overlaying Map with adjustable visibility of each layer.
+SunPy Series | Matplotlib | Visualization of timeseries from various instruments.
+Radiospectra | Matplotlib | Uses the [radiospectra](http://docs.sunpy.org/projects/radiospectra/en/latest/) package to visualize spectrograms from [e-Callisto](http://www.e-callisto.org/) instruments.
+2D FITS | Matplotlib | Representation through the AstroPy package, including the coordinate system (WCS).
 
 # Data Types
 
