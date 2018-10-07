@@ -26,6 +26,7 @@ Tool | menu_path<br>title<br>supported_data_types<br>supported_viewer_types<br>o
 ViewerTool | inherits from Tool | setupContent(content_widget)<br>connect(viewer_ctrl)<br>disconnect(viewer_ctrl)
 DataTool | inherits from Tool | setupContent(content_widget)<br>onDataChanged(viewer_ctrl)<br>modifyData(data_model)
 Toolbar | menu_path<br>supported_data_types<br>supported_viewer_types | setup(toolbar_widget)<br>connect(viewer_ctrl)<br>disconnect(viewer_ctrl)
+
 *Overview of controller implementations, with the configuration parameters and the methods required to implement.*
 
 All configuration options are optional. The setup of the returned object is done by
